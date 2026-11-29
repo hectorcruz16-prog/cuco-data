@@ -6,8 +6,8 @@
   "  ok: 484 jugadores · top: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3]]",
   "[hhp] Hashtag · proyecciones 2026-27 (top 30 gratis)",
   "  no encontré selector de cantidad; uso la página tal cual",
-  "  leídos 30: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3], ['Giannis Antetokounmpo', 4], ['Shai Gilgeous-Alexander', 5], ['Tyrese Maxey', 6]]",
-  "  ok: 30 proyecciones · ej: ('Victor Wembanyama', {'pts': 27.4, 'reb': 11.8, 'ast': 3.6, 'stl': 1.2, 'blk': 3.6, 'tpm': 1.7, 'to': 2.9, 'fgp': 0.498, 'ftp': 0.816, 'min': 30.8, 'gp': 66.0})",
+  "  leídos 30: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3], ['Jamal Murray', 4], ['Giannis Antetokounmpo', 5], ['Shai Gilgeous-Alexander', 6]]",
+  "  ok: 30 proyecciones · ej: ('Victor Wembanyama', {'pts': 29.6, 'reb': 12.3, 'ast': 3.8, 'stl': 1.3, 'blk': 3.6, 'tpm': 2.1, 'to': 3.0, 'fgp': 0.509, 'ftp': 0.817, 'min': 30.8, 'gp': 66.0})",
   "[fp] FantasyPros",
   "  leídos 540: [['Nikola Jokic', 1], ['Victor Wembanyama', 2], ['Luka Doncic', 3], ['Shai Gilgeous-Alexander', 4], ['Cade Cunningham', 5], ['Jayson Tatum', 6]]",
   "  ok: 540 jugadores · top: [['Nikola Jokic', 1], ['Victor Wembanyama', 2], ['Luka Doncic', 3]]",
@@ -21,7 +21,7 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 350 (nuevos 2)",
+  "  juegos guardados 353 (nuevos 3)",
   "  ok: temporada regular 484 · ej: ('Franz Wagner', {'team': 'ORL', 'gp': 15, 'gs': 15, 'min': 36.8, 'pts': 24.8, 'reb': 6.5, 'ast': 8.3, 'stl': 1.2, 'blk': 0.4, 'tpm': 1.2, 'to': 3.4, 'fgp': 0.478, 'ftp': 0.867})",
   "[depth] ESPN",
   "  ok: 528 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Aaron Wiggins', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1})]"
@@ -458,7 +458,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.7968752000"
+     "2.8004067000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -468,7 +468,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "-0.6779852000"
+     "-0.6781622000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -478,7 +478,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.6540389084"
+     "0.5476528258"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -488,7 +488,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.5939639093"
+     "2.6152228047"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -498,7 +498,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.2581873943"
+     "3.2656675214"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -508,7 +508,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.1569470754"
+     "0.1567755546"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -518,7 +518,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.2094606459"
+     "1.2160195983"
     ]
    ],
    "postbacks": [
@@ -527,8 +527,6 @@
    ],
    "text": [
     "rest of season rankings are on our projections page",
-    "MORE INFORMATION",
-    "MORE DETAILS",
     "Show"
    ]
   },
@@ -951,12 +949,12 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFfgpzz",
      "hidden",
-     "good"
+     "vgood"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "1.2154780000"
+     "1.8290777000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -966,27 +964,27 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "1.1602642000"
+     "1.2177367000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
      "hidden",
-     ""
+     "good"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.0566445130"
+     "0.6228115222"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
      "hidden",
-     "vgood"
+     "elite"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.1856493708"
+     "2.5488278799"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -996,7 +994,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "2.8908265204"
+     "3.0709306230"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -1006,7 +1004,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.2813571166"
+     "0.3581787738"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -1016,7 +1014,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "0.6140340281"
+     "0.7073555581"
     ]
    ],
    "postbacks": [
@@ -1129,7 +1127,7 @@
      "STL": "1.4",
      "BLK": "3.7",
      "TO": "2.2",
-     "TOTAL": "17.29"
+     "TOTAL": "17.25"
     },
     {
      "R#": "2",
@@ -1147,7 +1145,7 @@
      "STL": "1.9",
      "BLK": "0.5",
      "TO": "4.9",
-     "TOTAL": "14.22"
+     "TOTAL": "14.15"
     },
     {
      "R#": "3",
@@ -1165,7 +1163,7 @@
      "STL": "1.5",
      "BLK": "0.9",
      "TO": "3.4",
-     "TOTAL": "12.91"
+     "TOTAL": "12.83"
     }
    ]
   },
@@ -1199,16 +1197,16 @@
      "TEAM": "SA",
      "GP": "66",
      "MPG": "30.8",
-     "FG%": "0.498 (9.8/19.7)",
-     "FT%": "0.816 (6.1/7.4)",
-     "3PM": "1.7",
-     "PTS": "27.4",
-     "TREB": "11.8",
-     "AST": "3.6",
-     "STL": "1.2",
+     "FG%": "0.509 (10.6/20.9)",
+     "FT%": "0.817 (6.3/7.7)",
+     "3PM": "2.1",
+     "PTS": "29.6",
+     "TREB": "12.3",
+     "AST": "3.8",
+     "STL": "1.3",
      "BLK": "3.6",
-     "TO": "2.9",
-     "TOTAL": "15.26"
+     "TO": "3.0",
+     "TOTAL": "17.16"
     },
     {
      "R#": "2",
@@ -1222,12 +1220,12 @@
      "FT%": "0.802 (8.5/10.6)",
      "3PM": "4.9",
      "PTS": "37.3",
-     "TREB": "8.7",
-     "AST": "8.6",
-     "STL": "1.7",
+     "TREB": "7.7",
+     "AST": "8.0",
+     "STL": "1.9",
      "BLK": "0.5",
      "TO": "4.0",
-     "TOTAL": "14.77"
+     "TOTAL": "14.57"
     },
     {
      "R#": "3",
@@ -1246,7 +1244,7 @@
      "STL": "1.6",
      "BLK": "0.7",
      "TO": "3.3",
-     "TOTAL": "13.00"
+     "TOTAL": "13.03"
     }
    ]
   },
