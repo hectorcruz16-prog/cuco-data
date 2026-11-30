@@ -21,10 +21,10 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 361 (nuevos 8)",
+  "  juegos guardados 363 (nuevos 2)",
   "  ok: temporada regular 484 · ej: ('Bobby Portis', {'team': 'MIA', 'gp': 15, 'gs': 2, 'min': 17.9, 'pts': 6.9, 'reb': 4.8, 'ast': 1.3, 'stl': 0.5, 'blk': 0.3, 'tpm': 1.0, 'to': 0.7, 'fgp': 0.388, 'ftp': 0.8})",
   "[depth] ESPN",
-  "  ok: 530 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Aaron Wiggins', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1})]"
+  "  ok: 529 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Aaron Wiggins', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1})]"
  ],
  "forms": {
   "https://hashtagbasketball.com/fantasy-basketball-rankings": {
@@ -458,7 +458,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.8004067000"
+     "2.8783015000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -468,17 +468,17 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "-0.6781622000"
+     "-0.4046271000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
      "hidden",
-     "good"
+     ""
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.5476528258"
+     "0.4848817900"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -488,7 +488,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.6152228047"
+     "2.6728041098"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -498,7 +498,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.2656675214"
+     "3.2108166147"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -508,7 +508,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.1567755546"
+     "0.1561104632"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -518,7 +518,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.2160195983"
+     "1.4289815969"
     ]
    ],
    "postbacks": [
@@ -527,8 +527,6 @@
    ],
    "text": [
     "rest of season rankings are on our projections page",
-    "MORE INFORMATION",
-    "MORE DETAILS",
     "Show"
    ]
   },
@@ -956,7 +954,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "1.8315372000"
+     "1.8609870000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -966,7 +964,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "1.2177492000"
+     "1.2103313000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -976,7 +974,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.6227409481"
+     "0.6241248122"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -986,7 +984,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.5483627098"
+     "2.5627551376"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -996,7 +994,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.0804665511"
+     "3.0738787909"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -1006,7 +1004,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.3571626441"
+     "0.3579525014"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -1016,7 +1014,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "0.7070841765"
+     "0.6973540503"
     ]
    ],
    "postbacks": [
@@ -1118,54 +1116,54 @@
      "PLAYER": "Victor Wembanyama V.Wembanyama",
      "POS": "C",
      "TEAM": "SA",
-     "GP": "19",
-     "MPG": "30.7",
-     "FG%": "0.534 (11.5/21.5)",
-     "FT%": "0.754 (5.3/7.1)",
+     "GP": "20",
+     "MPG": "30.8",
+     "FG%": "0.536 (11.6/21.6)",
+     "FT%": "0.765 (5.7/7.5)",
      "3PM": "2.1",
-     "PTS": "30.4",
-     "TREB": "12.7",
+     "PTS": "30.9",
+     "TREB": "12.6",
      "AST": "3.1",
-     "STL": "1.4",
-     "BLK": "3.7",
+     "STL": "1.5",
+     "BLK": "3.9",
      "TO": "2.2",
-     "TOTAL": "17.25"
+     "TOTAL": "18.19"
     },
     {
      "R#": "2",
      "PLAYER": "Luka Doncic L.Doncic",
      "POS": "PG,SG",
      "TEAM": "LAL",
-     "GP": "17",
+     "GP": "18",
      "MPG": "36.3",
-     "FG%": "0.459 (11.6/25.4)",
-     "FT%": "0.861 (8.4/9.8)",
-     "3PM": "4.6",
-     "PTS": "36.3",
-     "TREB": "6.5",
-     "AST": "7.7",
-     "STL": "1.9",
-     "BLK": "0.5",
+     "FG%": "0.461 (11.7/25.4)",
+     "FT%": "0.866 (8.3/9.6)",
+     "3PM": "4.7",
+     "PTS": "36.4",
+     "TREB": "6.6",
+     "AST": "7.6",
+     "STL": "1.8",
+     "BLK": "0.6",
      "TO": "4.9",
-     "TOTAL": "14.15"
+     "TOTAL": "14.41"
     },
     {
      "R#": "3",
      "PLAYER": "Nikola Jokic N.Jokic",
      "POS": "C",
      "TEAM": "DEN",
-     "GP": "17",
-     "MPG": "36.8",
-     "FG%": "0.520 (9.4/18.0)",
-     "FT%": "0.887 (4.2/4.7)",
+     "GP": "18",
+     "MPG": "36.9",
+     "FG%": "0.525 (9.3/17.8)",
+     "FT%": "0.894 (4.2/4.7)",
      "3PM": "1.3",
      "PTS": "24.2",
-     "TREB": "10.8",
-     "AST": "9.3",
-     "STL": "1.5",
-     "BLK": "0.9",
-     "TO": "3.4",
-     "TOTAL": "12.83"
+     "TREB": "10.7",
+     "AST": "9.0",
+     "STL": "1.6",
+     "BLK": "0.8",
+     "TO": "3.3",
+     "TOTAL": "12.85"
     }
    ]
   },
@@ -1208,7 +1206,7 @@
      "STL": "1.3",
      "BLK": "3.6",
      "TO": "3.0",
-     "TOTAL": "17.20"
+     "TOTAL": "17.24"
     },
     {
      "R#": "2",
@@ -1227,7 +1225,7 @@
      "STL": "1.9",
      "BLK": "0.5",
      "TO": "4.0",
-     "TOTAL": "14.57"
+     "TOTAL": "14.60"
     },
     {
      "R#": "3",
@@ -1246,7 +1244,7 @@
      "STL": "1.6",
      "BLK": "0.7",
      "TO": "3.3",
-     "TOTAL": "13.03"
+     "TOTAL": "13.04"
     }
    ]
   },
@@ -1269,7 +1267,7 @@
     },
     {
      "RANK": "2",
-     "PLAYER": "Victor Wembanyama (SAS - C)",
+     "PLAYER": "Victor Wembanyama (SAS - C) OUT",
      "YAHOO": "2",
      "ESPN": "2",
      "AVG": "2.0"
