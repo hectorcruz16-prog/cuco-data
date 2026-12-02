@@ -2,11 +2,11 @@
  "log": [
   "[hh] Hashtag Basketball (ranking 9-cat temporada pasada)",
   "  selector ctl00$ContentPlaceHolder1$DDSHOW: ['30', '50', '100', '200', '300', '400', '900'] -> 900",
-  "  leídos 484: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3], ['Stephen Curry', 4], ['Jamal Murray', 5], ['Tyrese Haliburton', 6]]",
-  "  ok: 484 jugadores · top: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3]]",
+  "  leídos 485: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3], ['Stephen Curry', 4], ['Jamal Murray', 5], ['Cooper Flagg', 6]]",
+  "  ok: 485 jugadores · top: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3]]",
   "[hhp] Hashtag · proyecciones 2026-27 (top 30 gratis)",
   "  no encontré selector de cantidad; uso la página tal cual",
-  "  leídos 30: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3], ['Jamal Murray', 4], ['Giannis Antetokounmpo', 5], ['Shai Gilgeous-Alexander', 6]]",
+  "  leídos 30: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3], ['Giannis Antetokounmpo', 4], ['Jamal Murray', 5], ['Shai Gilgeous-Alexander', 6]]",
   "  ok: 30 proyecciones · ej: ('Victor Wembanyama', {'pts': 29.6, 'reb': 12.3, 'ast': 3.8, 'stl': 1.3, 'blk': 3.6, 'tpm': 2.1, 'to': 3.0, 'fgp': 0.509, 'ftp': 0.817, 'min': 30.8, 'gp': 66.0})",
   "[fp] FantasyPros",
   "  leídos 540: [['Nikola Jokic', 1], ['Victor Wembanyama', 2], ['Luka Doncic', 3], ['Shai Gilgeous-Alexander', 4], ['Cade Cunningham', 5], ['Jayson Tatum', 6]]",
@@ -21,8 +21,8 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 363 (nuevos 2)",
-  "  ok: temporada regular 484 · ej: ('Bobby Portis', {'team': 'MIA', 'gp': 15, 'gs': 2, 'min': 17.9, 'pts': 6.9, 'reb': 4.8, 'ast': 1.3, 'stl': 0.5, 'blk': 0.3, 'tpm': 1.0, 'to': 0.7, 'fgp': 0.388, 'ftp': 0.8})",
+  "  juegos guardados 378 (nuevos 15)",
+  "  ok: temporada regular 485 · ej: ('Pascal Siakam', {'team': 'IND', 'gp': 15, 'gs': 15, 'min': 31.9, 'pts': 22.2, 'reb': 4.8, 'ast': 3.6, 'stl': 1.1, 'blk': 0.1, 'tpm': 1.7, 'to': 1.5, 'fgp': 0.492, 'ftp': 0.776})",
   "[depth] ESPN",
   "  ok: 529 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Aaron Wiggins', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1})]"
  ],
@@ -458,7 +458,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.8783015000"
+     "2.9070549000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -468,7 +468,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "-0.4046271000"
+     "-0.4056126000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -478,7 +478,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.4848817900"
+     "0.3780017346"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -488,7 +488,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.6728041098"
+     "2.6826784881"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -498,7 +498,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.2108166147"
+     "3.2649972659"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -508,7 +508,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.1561104632"
+     "0.1574812659"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -518,7 +518,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.4289815969"
+     "1.2214188646"
     ]
    ],
    "postbacks": [
@@ -527,6 +527,8 @@
    ],
    "text": [
     "rest of season rankings are on our projections page",
+    "MORE INFORMATION",
+    "MORE DETAILS",
     "Show"
    ]
   },
@@ -954,7 +956,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "1.8609870000"
+     "1.8754906000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -964,7 +966,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "1.2103313000"
+     "1.1997010000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -974,7 +976,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.6241248122"
+     "0.5814050939"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -984,7 +986,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.5627551376"
+     "2.5697787350"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -994,7 +996,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.0738787909"
+     "3.0924309658"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -1004,7 +1006,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.3579525014"
+     "0.3698169233"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -1014,7 +1016,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "0.6973540503"
+     "0.6754437550"
     ]
    ],
    "postbacks": [
@@ -1046,7 +1048,7 @@
     "BLK",
     "TO",
     "TOTAL",
-    522
+    523
    ]
   ],
   [
@@ -1109,7 +1111,7 @@
     "TO",
     "TOTAL"
    ],
-   "n": 484,
+   "n": 485,
    "sample": [
     {
      "R#": "1",
@@ -1127,43 +1129,43 @@
      "STL": "1.5",
      "BLK": "3.9",
      "TO": "2.2",
-     "TOTAL": "18.19"
+     "TOTAL": "18.03"
     },
     {
      "R#": "2",
      "PLAYER": "Luka Doncic L.Doncic",
      "POS": "PG,SG",
      "TEAM": "LAL",
-     "GP": "18",
-     "MPG": "36.3",
-     "FG%": "0.461 (11.7/25.4)",
-     "FT%": "0.866 (8.3/9.6)",
-     "3PM": "4.7",
-     "PTS": "36.4",
-     "TREB": "6.6",
-     "AST": "7.6",
+     "GP": "19",
+     "MPG": "36.4",
+     "FG%": "0.455 (11.6/25.5)",
+     "FT%": "0.871 (8.2/9.4)",
+     "3PM": "4.5",
+     "PTS": "35.8",
+     "TREB": "6.3",
+     "AST": "7.7",
      "STL": "1.8",
      "BLK": "0.6",
      "TO": "4.9",
-     "TOTAL": "14.41"
+     "TOTAL": "13.73"
     },
     {
      "R#": "3",
      "PLAYER": "Nikola Jokic N.Jokic",
      "POS": "C",
      "TEAM": "DEN",
-     "GP": "18",
+     "GP": "19",
      "MPG": "36.9",
-     "FG%": "0.525 (9.3/17.8)",
-     "FT%": "0.894 (4.2/4.7)",
+     "FG%": "0.530 (9.4/17.8)",
+     "FT%": "0.889 (4.2/4.7)",
      "3PM": "1.3",
-     "PTS": "24.2",
-     "TREB": "10.7",
-     "AST": "9.0",
+     "PTS": "24.4",
+     "TREB": "11.1",
+     "AST": "8.8",
      "STL": "1.6",
      "BLK": "0.8",
-     "TO": "3.3",
-     "TOTAL": "12.85"
+     "TO": "3.4",
+     "TOTAL": "12.84"
     }
    ]
   },
@@ -1216,16 +1218,16 @@
      "TEAM": "LAL",
      "GP": "68",
      "MPG": "35.4",
-     "FG%": "0.486 (12.0/24.7)",
-     "FT%": "0.802 (8.5/10.6)",
-     "3PM": "4.9",
-     "PTS": "37.3",
-     "TREB": "7.7",
-     "AST": "8.0",
-     "STL": "1.9",
+     "FG%": "0.467 (11.5/24.6)",
+     "FT%": "0.858 (7.1/8.3)",
+     "3PM": "4.4",
+     "PTS": "34.6",
+     "TREB": "7.0",
+     "AST": "7.7",
+     "STL": "1.8",
      "BLK": "0.5",
      "TO": "4.0",
-     "TOTAL": "14.60"
+     "TOTAL": "13.86"
     },
     {
      "R#": "3",
@@ -1244,7 +1246,7 @@
      "STL": "1.6",
      "BLK": "0.7",
      "TO": "3.3",
-     "TOTAL": "13.04"
+     "TOTAL": "13.02"
     }
    ]
   },
@@ -1267,7 +1269,7 @@
     },
     {
      "RANK": "2",
-     "PLAYER": "Victor Wembanyama (SAS - C) OUT",
+     "PLAYER": "Victor Wembanyama (SAS - C)",
      "YAHOO": "2",
      "ESPN": "2",
      "AVG": "2.0"
