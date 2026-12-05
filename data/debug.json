@@ -21,8 +21,8 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 389 (nuevos 3)",
-  "  ok: temporada regular 490 · ej: ('Anthony Davis', {'team': 'WSH', 'gp': 15, 'gs': 15, 'min': 34.9, 'pts': 25.5, 'reb': 10.6, 'ast': 2.4, 'stl': 1.1, 'blk': 1.5, 'tpm': 0.7, 'to': 1.8, 'fgp': 0.548, 'ftp': 0.837})",
+  "  juegos guardados 385 (nuevos 1)",
+  "  ok: temporada regular 490 · ej: ('LeBron James', {'team': 'PHI', 'gp': 15, 'gs': 15, 'min': 32.7, 'pts': 18.5, 'reb': 6.7, 'ast': 6.9, 'stl': 0.9, 'blk': 0.5, 'tpm': 1.8, 'to': 2.2, 'fgp': 0.533, 'ftp': 0.8})",
   "[depth] ESPN",
   "  ok: 529 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Aaron Wiggins', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1})]"
  ],
@@ -527,6 +527,8 @@
    ],
    "text": [
     "rest of season rankings are on our projections page",
+    "MORE INFORMATION",
+    "MORE DETAILS",
     "Show"
    ]
   },
@@ -1192,7 +1194,7 @@
     {
      "R#": "1",
      "PLAYER": "Victor Wembanyama V.Wembanyama",
-     "ADP": "",
+     "ADP": "3.0",
      "POS": "C",
      "TEAM": "SA",
      "GP": "66",
@@ -1211,7 +1213,7 @@
     {
      "R#": "2",
      "PLAYER": "Luka Doncic L.Doncic",
-     "ADP": "",
+     "ADP": "3.6",
      "POS": "PG",
      "TEAM": "LAL",
      "GP": "68",
@@ -1230,7 +1232,7 @@
     {
      "R#": "3",
      "PLAYER": "Nikola Jokic N.Jokic",
-     "ADP": "",
+     "ADP": "1.4",
      "POS": "C",
      "TEAM": "DEN",
      "GP": "72",
