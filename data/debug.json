@@ -2,7 +2,7 @@
  "log": [
   "[hh] Hashtag Basketball (ranking 9-cat temporada pasada)",
   "  selector ctl00$ContentPlaceHolder1$DDSHOW: ['30', '50', '100', '200', '300', '400', '900'] -> 900",
-  "  leídos 490: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3], ['Stephen Curry', 4], ['Jamal Murray', 5], ['Cooper Flagg', 6]]",
+  "  leídos 490: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3], ['Stephen Curry', 4], ['Cooper Flagg', 5], ['Jamal Murray', 6]]",
   "  ok: 490 jugadores · top: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3]]",
   "[hhp] Hashtag · proyecciones 2026-27 (top 30 gratis)",
   "  no encontré selector de cantidad; uso la página tal cual",
@@ -21,7 +21,7 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 385 (nuevos 1)",
+  "  juegos guardados 386 (nuevos 1)",
   "  ok: temporada regular 490 · ej: ('LeBron James', {'team': 'PHI', 'gp': 15, 'gs': 15, 'min': 32.7, 'pts': 18.5, 'reb': 6.7, 'ast': 6.9, 'stl': 0.9, 'blk': 0.5, 'tpm': 1.8, 'to': 2.2, 'fgp': 0.533, 'ftp': 0.8})",
   "[depth] ESPN",
   "  ok: 529 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Aaron Wiggins', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1})]"
@@ -458,7 +458,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.9153230000"
+     "3.0437919000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -468,7 +468,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "-0.1768260000"
+     "-0.0265567000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -478,7 +478,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.5387320637"
+     "0.5823833814"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -488,7 +488,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.6548816979"
+     "2.7095173526"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -498,7 +498,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.2321749486"
+     "3.1138629932"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -508,7 +508,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.1590244825"
+     "0.1060041400"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -518,7 +518,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.2222305803"
+     "1.2301831068"
     ]
    ],
    "postbacks": [
@@ -1118,16 +1118,16 @@
      "PLAYER": "Victor Wembanyama V.Wembanyama",
      "POS": "C",
      "TEAM": "SA",
-     "GP": "21",
-     "MPG": "31.0",
-     "FG%": "0.538 (11.5/21.4)",
-     "FT%": "0.774 (5.9/7.6)",
+     "GP": "22",
+     "MPG": "31.2",
+     "FG%": "0.541 (11.6/21.4)",
+     "FT%": "0.779 (6.1/7.8)",
      "3PM": "2.1",
-     "PTS": "31.0",
-     "TREB": "12.5",
-     "AST": "3.2",
+     "PTS": "31.4",
+     "TREB": "12.2",
+     "AST": "3.1",
      "STL": "1.5",
-     "BLK": "3.8",
+     "BLK": "3.7",
      "TO": "2.1",
      "TOTAL": "18.17"
     },
@@ -1147,7 +1147,7 @@
      "STL": "2.0",
      "BLK": "0.6",
      "TO": "5.0",
-     "TOTAL": "14.60"
+     "TOTAL": "14.61"
     },
     {
      "R#": "3",
@@ -1165,7 +1165,7 @@
      "STL": "1.6",
      "BLK": "0.9",
      "TO": "3.6",
-     "TOTAL": "12.99"
+     "TOTAL": "13.00"
     }
    ]
   },
