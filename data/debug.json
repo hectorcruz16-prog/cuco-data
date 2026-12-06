@@ -21,8 +21,8 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 386 (nuevos 1)",
-  "  ok: temporada regular 490 · ej: ('LeBron James', {'team': 'PHI', 'gp': 15, 'gs': 15, 'min': 32.7, 'pts': 18.5, 'reb': 6.7, 'ast': 6.9, 'stl': 0.9, 'blk': 0.5, 'tpm': 1.8, 'to': 2.2, 'fgp': 0.533, 'ftp': 0.8})",
+  "  juegos guardados 383 (nuevos 1)",
+  "  ok: temporada regular 490 · ej: ('Paul George', {'team': 'BOS', 'gp': 15, 'gs': 15, 'min': 30.1, 'pts': 18.3, 'reb': 5.1, 'ast': 4.1, 'stl': 1.8, 'blk': 0.4, 'tpm': 2.9, 'to': 2.7, 'fgp': 0.438, 'ftp': 0.78})",
   "[depth] ESPN",
   "  ok: 529 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Aaron Wiggins', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1})]"
  ],
@@ -956,7 +956,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "1.8318464000"
+     "1.8319265000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -986,7 +986,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.5709054887"
+     "2.5705910529"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -1006,7 +1006,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.4039929499"
+     "0.3811717483"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -1208,7 +1208,7 @@
      "STL": "1.3",
      "BLK": "3.6",
      "TO": "3.0",
-     "TOTAL": "17.21"
+     "TOTAL": "17.19"
     },
     {
      "R#": "2",
@@ -1227,7 +1227,7 @@
      "STL": "1.8",
      "BLK": "0.5",
      "TO": "4.0",
-     "TOTAL": "13.86"
+     "TOTAL": "13.83"
     },
     {
      "R#": "3",
@@ -1246,7 +1246,7 @@
      "STL": "1.6",
      "BLK": "0.7",
      "TO": "3.3",
-     "TOTAL": "13.03"
+     "TOTAL": "13.00"
     }
    ]
   },
