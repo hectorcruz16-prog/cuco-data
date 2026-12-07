@@ -21,8 +21,8 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 384 (nuevos 1)",
-  "  ok: temporada regular 490 · ej: ('Paul George', {'team': 'BOS', 'gp': 15, 'gs': 15, 'min': 30.1, 'pts': 18.3, 'reb': 5.1, 'ast': 4.1, 'stl': 1.8, 'blk': 0.4, 'tpm': 2.9, 'to': 2.7, 'fgp': 0.438, 'ftp': 0.78})",
+  "  juegos guardados 385 (nuevos 6)",
+  "  ok: temporada regular 491 · ej: ('Dillon Brooks', {'team': 'PHX', 'gp': 15, 'gs': 15, 'min': 29.0, 'pts': 15.6, 'reb': 3.5, 'ast': 2.2, 'stl': 0.3, 'blk': 0.0, 'tpm': 1.9, 'to': 1.6, 'fgp': 0.473, 'ftp': 0.65})",
   "[depth] ESPN",
   "  ok: 529 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Aaron Wiggins', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1})]"
  ],
