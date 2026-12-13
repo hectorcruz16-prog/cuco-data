@@ -21,8 +21,8 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 381 (nuevos 6)",
-  "  ok: temporada regular 492 · ej: ('Karl-Anthony Towns', {'team': 'NY', 'gp': 15, 'gs': 15, 'min': 33.2, 'pts': 22.7, 'reb': 12.8, 'ast': 4.7, 'stl': 1.2, 'blk': 1.0, 'tpm': 2.1, 'to': 2.4, 'fgp': 0.536, 'ftp': 0.761})",
+  "  juegos guardados 378 (nuevos 2)",
+  "  ok: temporada regular 493 · ej: ('Pete Nance', {'team': 'MIL', 'gp': 9, 'gs': 2, 'min': 18.9, 'pts': 6.8, 'reb': 2.9, 'ast': 1.8, 'stl': 0.2, 'blk': 0.3, 'tpm': 1.3, 'to': 0.6, 'fgp': 0.524, 'ftp': 0.833})",
   "[depth] ESPN",
   "  ok: 528 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Aaron Wiggins', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1})]"
  ],
@@ -956,7 +956,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "1.8152417000"
+     "1.8190407000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -966,7 +966,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "1.1698155000"
+     "1.1699617000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -976,7 +976,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.5792070533"
+     "0.5466273143"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -986,7 +986,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.5570113290"
+     "2.5586408378"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -1006,7 +1006,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.3685013843"
+     "0.3798017596"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -1016,7 +1016,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "0.6457568457"
+     "0.6455659269"
     ]
    ],
    "postbacks": [
@@ -1208,7 +1208,7 @@
      "STL": "1.3",
      "BLK": "3.6",
      "TO": "3.0",
-     "TOTAL": "17.05"
+     "TOTAL": "17.04"
     },
     {
      "R#": "2",
@@ -1246,7 +1246,7 @@
      "STL": "1.6",
      "BLK": "0.7",
      "TO": "3.3",
-     "TOTAL": "12.86"
+     "TOTAL": "12.85"
     }
    ]
   },
@@ -1269,7 +1269,7 @@
     },
     {
      "RANK": "2",
-     "PLAYER": "Victor Wembanyama (SAS - C) DTD",
+     "PLAYER": "Victor Wembanyama (SAS - C)",
      "YAHOO": "2",
      "ESPN": "2",
      "AVG": "2.0"
