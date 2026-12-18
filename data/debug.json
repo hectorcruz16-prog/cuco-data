@@ -2,7 +2,7 @@
  "log": [
   "[hh] Hashtag Basketball (ranking 9-cat temporada pasada)",
   "  selector ctl00$ContentPlaceHolder1$DDSHOW: ['30', '50', '100', '200', '300', '400', '900'] -> 900",
-  "  leídos 499: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Stephen Curry', 3], ['Nikola Jokic', 4], ['Cooper Flagg', 5], ['Jamal Murray', 6]]",
+  "  leídos 499: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Stephen Curry', 3], ['Cooper Flagg', 4], ['Nikola Jokic', 5], ['Jamal Murray', 6]]",
   "  ok: 499 jugadores · top: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Stephen Curry', 3]]",
   "[hhp] Hashtag · proyecciones 2026-27 (top 30 gratis)",
   "  no encontré selector de cantidad; uso la página tal cual",
@@ -21,8 +21,8 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 396 (nuevos 0)",
-  "  ok: temporada regular 499 · ej: ('Brandon Ingram', {'team': 'LAC', 'gp': 9, 'gs': 9, 'min': 32.0, 'pts': 18.0, 'reb': 5.3, 'ast': 4.8, 'stl': 0.9, 'blk': 0.7, 'tpm': 1.3, 'to': 3.3, 'fgp': 0.407, 'ftp': 0.857})",
+  "  juegos guardados 399 (nuevos 3)",
+  "  ok: temporada regular 499 · ej: ('Toumani Camara', {'team': 'POR', 'gp': 15, 'gs': 15, 'min': 33.7, 'pts': 12.9, 'reb': 5.1, 'ast': 1.6, 'stl': 0.9, 'blk': 0.8, 'tpm': 2.7, 'to': 1.5, 'fgp': 0.383, 'ftp': 0.778})",
   "[depth] ESPN",
   "  ok: 528 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Aaron Wiggins', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1})]"
  ],
@@ -458,7 +458,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "3.0501156000"
+     "3.0553280000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -468,7 +468,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.4693064000"
+     "0.4683446000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -478,7 +478,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.6371487930"
+     "0.6367651004"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -488,7 +488,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.8480835840"
+     "2.8468383319"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -498,7 +498,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.2504550021"
+     "3.2526969241"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -508,7 +508,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.2148829207"
+     "0.2143825811"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -518,7 +518,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.2747471304"
+     "1.2712956305"
     ]
    ],
    "postbacks": [
@@ -1145,7 +1145,7 @@
      "STL": "1.8",
      "BLK": "0.5",
      "TO": "4.9",
-     "TOTAL": "14.23"
+     "TOTAL": "14.22"
     },
     {
      "R#": "3",
@@ -1163,7 +1163,7 @@
      "STL": "0.8",
      "BLK": "0.2",
      "TO": "1.9",
-     "TOTAL": "12.68"
+     "TOTAL": "12.67"
     }
    ]
   },
