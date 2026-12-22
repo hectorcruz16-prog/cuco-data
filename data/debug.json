@@ -2,8 +2,8 @@
  "log": [
   "[hh] Hashtag Basketball (ranking 9-cat temporada pasada)",
   "  selector ctl00$ContentPlaceHolder1$DDSHOW: ['30', '50', '100', '200', '300', '400', '900'] -> 900",
-  "  leídos 500: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Cooper Flagg', 3], ['Stephen Curry', 4], ['Nikola Jokic', 5], ['Jamal Murray', 6]]",
-  "  ok: 500 jugadores · top: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Cooper Flagg', 3]]",
+  "  leídos 501: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Cooper Flagg', 3], ['Stephen Curry', 4], ['Nikola Jokic', 5], ['Jamal Murray', 6]]",
+  "  ok: 501 jugadores · top: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Cooper Flagg', 3]]",
   "[hhp] Hashtag · proyecciones 2026-27 (top 30 gratis)",
   "  no encontré selector de cantidad; uso la página tal cual",
   "  leídos 30: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3], ['Cooper Flagg', 4], ['Karl-Anthony Towns', 5], ['Giannis Antetokounmpo', 6]]",
@@ -17,14 +17,14 @@
   "[bbref] 2026",
   "  ok: 583 jugadores",
   "[bbref] 2027",
-  "  ok: 501 jugadores",
+  "  ok: 502 jugadores",
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 415 (nuevos 6)",
+  "  juegos guardados 419 (nuevos 4)",
   "  ok: temporada regular 500 · ej: ('LeBron James', {'team': 'PHI', 'gp': 15, 'gs': 15, 'min': 32.9, 'pts': 19.5, 'reb': 5.9, 'ast': 6.3, 'stl': 0.8, 'blk': 0.4, 'tpm': 2.4, 'to': 2.1, 'fgp': 0.553, 'ftp': 0.783})",
   "[depth] ESPN",
-  "  ok: 527 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Aaron Wiggins', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1})]"
+  "  ok: 527 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1}), ('Dyson Daniels', {'team': 'ATL', 'pos': 'SF', 'rank': 1})]"
  ],
  "forms": {
   "https://hashtagbasketball.com/fantasy-basketball-rankings": {
@@ -458,7 +458,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.9585461000"
+     "2.9962221000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -468,17 +468,17 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.4434956000"
+     "0.4427363000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
      "hidden",
-     ""
+     "good"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.4753441491"
+     "0.5845435002"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -488,7 +488,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.8064069821"
+     "2.8348230403"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -498,7 +498,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.3030442656"
+     "3.2744530654"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -508,7 +508,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.1606049712"
+     "0.1610664203"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -518,7 +518,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.0577021064"
+     "1.0637301191"
     ]
    ],
    "postbacks": [
@@ -527,8 +527,6 @@
    ],
    "text": [
     "rest of season rankings are on our projections page",
-    "MORE INFORMATION",
-    "MORE DETAILS",
     "Show"
    ]
   },
@@ -956,7 +954,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.5939210000"
+     "2.5920573000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -976,7 +974,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.5542338057"
+     "0.5539041374"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -986,7 +984,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.9801796608"
+     "2.9775845253"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -996,7 +994,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.3921843423"
+     "3.3929417945"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -1006,7 +1004,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.1690885522"
+     "0.1690557364"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -1016,7 +1014,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.0738781126"
+     "1.0732215010"
     ]
    ],
    "postbacks": [
@@ -1048,7 +1046,7 @@
     "BLK",
     "TO",
     "TOTAL",
-    539
+    540
    ]
   ],
   [
@@ -1111,7 +1109,7 @@
     "TO",
     "TOTAL"
    ],
-   "n": 500,
+   "n": 501,
    "sample": [
     {
      "R#": "1",
@@ -1129,25 +1127,25 @@
      "STL": "1.4",
      "BLK": "3.8",
      "TO": "2.2",
-     "TOTAL": "18.94"
+     "TOTAL": "19.35"
     },
     {
      "R#": "2",
      "PLAYER": "Luka Doncic L.Doncic",
      "POS": "PG,SG",
      "TEAM": "LAL",
-     "GP": "23",
+     "GP": "24",
      "MPG": "36.4",
-     "FG%": "0.457 (11.7/25.5)",
-     "FT%": "0.857 (8.3/9.7)",
+     "FG%": "0.457 (11.8/25.7)",
+     "FT%": "0.853 (8.2/9.6)",
      "3PM": "4.8",
-     "PTS": "36.4",
-     "TREB": "6.7",
+     "PTS": "36.5",
+     "TREB": "6.6",
      "AST": "7.8",
-     "STL": "1.8",
+     "STL": "1.7",
      "BLK": "0.5",
-     "TO": "5.0",
-     "TOTAL": "13.91"
+     "TO": "4.8",
+     "TOTAL": "13.93"
     },
     {
      "R#": "3",
@@ -1165,7 +1163,7 @@
      "STL": "2.2",
      "BLK": "1.0",
      "TO": "3.5",
-     "TOTAL": "12.71"
+     "TOTAL": "13.07"
     }
    ]
   },
@@ -1227,7 +1225,7 @@
      "STL": "1.8",
      "BLK": "0.5",
      "TO": "4.0",
-     "TOTAL": "13.65"
+     "TOTAL": "13.64"
     },
     {
      "R#": "3",
