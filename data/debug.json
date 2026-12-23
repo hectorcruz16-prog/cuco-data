@@ -21,8 +21,8 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 419 (nuevos 4)",
-  "  ok: temporada regular 500 · ej: ('LeBron James', {'team': 'PHI', 'gp': 15, 'gs': 15, 'min': 32.9, 'pts': 19.5, 'reb': 5.9, 'ast': 6.3, 'stl': 0.8, 'blk': 0.4, 'tpm': 2.4, 'to': 2.1, 'fgp': 0.553, 'ftp': 0.783})",
+  "  juegos guardados 407 (nuevos 0)",
+  "  ok: temporada regular 497 · ej: ('LeBron James', {'team': 'PHI', 'gp': 15, 'gs': 15, 'min': 32.9, 'pts': 19.5, 'reb': 5.9, 'ast': 6.3, 'stl': 0.8, 'blk': 0.4, 'tpm': 2.4, 'to': 2.1, 'fgp': 0.553, 'ftp': 0.783})",
   "[depth] ESPN",
   "  ok: 527 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1}), ('Dyson Daniels', {'team': 'ATL', 'pos': 'SF', 'rank': 1})]"
  ],
@@ -1267,7 +1267,7 @@
     },
     {
      "RANK": "2",
-     "PLAYER": "Victor Wembanyama (SAS - C) OUT",
+     "PLAYER": "Victor Wembanyama (SAS - C)",
      "YAHOO": "2",
      "ESPN": "2",
      "AVG": "2.0"
