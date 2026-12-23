@@ -21,10 +21,10 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 407 (nuevos 0)",
-  "  ok: temporada regular 497 · ej: ('LeBron James', {'team': 'PHI', 'gp': 15, 'gs': 15, 'min': 32.9, 'pts': 19.5, 'reb': 5.9, 'ast': 6.3, 'stl': 0.8, 'blk': 0.4, 'tpm': 2.4, 'to': 2.1, 'fgp': 0.553, 'ftp': 0.783})",
+  "  juegos guardados 410 (nuevos 3)",
+  "  ok: temporada regular 497 · ej: ('RJ Barrett', {'team': 'TOR', 'gp': 15, 'gs': 15, 'min': 34.1, 'pts': 19.3, 'reb': 6.3, 'ast': 4.2, 'stl': 0.5, 'blk': 0.3, 'tpm': 1.5, 'to': 2.6, 'fgp': 0.443, 'ftp': 0.623})",
   "[depth] ESPN",
-  "  ok: 527 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1}), ('Dyson Daniels', {'team': 'ATL', 'pos': 'SF', 'rank': 1})]"
+  "  ok: 528 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1}), ('Dyson Daniels', {'team': 'ATL', 'pos': 'SF', 'rank': 1})]"
  ],
  "forms": {
   "https://hashtagbasketball.com/fantasy-basketball-rankings": {
@@ -458,7 +458,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.9962221000"
+     "2.9919267000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -468,7 +468,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.4427363000"
+     "0.4430642000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -478,7 +478,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.5845435002"
+     "0.5837723409"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -488,7 +488,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.8348230403"
+     "2.8341274465"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -498,7 +498,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.2744530654"
+     "3.2734848961"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -508,7 +508,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.1610664203"
+     "0.1609080178"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -518,7 +518,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.0637301191"
+     "1.0659449767"
     ]
    ],
    "postbacks": [
@@ -527,6 +527,8 @@
    ],
    "text": [
     "rest of season rankings are on our projections page",
+    "MORE INFORMATION",
+    "MORE DETAILS",
     "Show"
    ]
   },
@@ -954,7 +956,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.5920573000"
+     "2.5922463000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -964,7 +966,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "1.2227142000"
+     "1.2226745000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -974,7 +976,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.5539041374"
+     "0.5539478654"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -984,7 +986,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.9775845253"
+     "2.9804233083"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -994,7 +996,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.3929417945"
+     "3.3935365481"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -1004,7 +1006,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.1690557364"
+     "0.1691335454"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -1014,7 +1016,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.0732215010"
+     "1.0743271528"
     ]
    ],
    "postbacks": [
@@ -1127,7 +1129,7 @@
      "STL": "1.4",
      "BLK": "3.8",
      "TO": "2.2",
-     "TOTAL": "19.35"
+     "TOTAL": "19.33"
     },
     {
      "R#": "2",
@@ -1145,25 +1147,25 @@
      "STL": "1.7",
      "BLK": "0.5",
      "TO": "4.8",
-     "TOTAL": "13.93"
+     "TOTAL": "13.92"
     },
     {
      "R#": "3",
      "PLAYER": "Cooper Flagg C.Flagg",
      "POS": "SG,SF,PF",
      "TEAM": "DAL",
-     "GP": "26",
-     "MPG": "35.0",
-     "FG%": "0.487 (9.0/18.4)",
+     "GP": "27",
+     "MPG": "35.1",
+     "FG%": "0.489 (9.0/18.3)",
      "FT%": "0.878 (7.2/8.2)",
-     "3PM": "1.5",
-     "PTS": "26.6",
-     "TREB": "6.8",
+     "3PM": "1.6",
+     "PTS": "26.7",
+     "TREB": "6.9",
      "AST": "7.7",
-     "STL": "2.2",
+     "STL": "2.1",
      "BLK": "1.0",
      "TO": "3.5",
-     "TOTAL": "13.07"
+     "TOTAL": "13.05"
     }
    ]
   },
@@ -1225,7 +1227,7 @@
      "STL": "1.8",
      "BLK": "0.5",
      "TO": "4.0",
-     "TOTAL": "13.64"
+     "TOTAL": "13.65"
     },
     {
      "R#": "3",
