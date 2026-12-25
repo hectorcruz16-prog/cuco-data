@@ -9,8 +9,8 @@
   "  leídos 30: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3], ['Cooper Flagg', 4], ['Karl-Anthony Towns', 5], ['Giannis Antetokounmpo', 6]]",
   "  ok: 30 proyecciones · ej: ('Victor Wembanyama', {'pts': 32.4, 'reb': 13.0, 'ast': 3.3, 'stl': 1.4, 'blk': 3.8, 'tpm': 2.2, 'to': 2.1, 'fgp': 0.521, 'ftp': 0.818, 'min': 32.8, 'gp': 66.0})",
   "[fp] FantasyPros",
-  "  leídos 308: [['Nikola Jokic', 1], ['Victor Wembanyama', 2], ['Luka Doncic', 3], ['Shai Gilgeous-Alexander', 4], ['Jayson Tatum', 5], ['Cade Cunningham', 6]]",
-  "  ok: 308 jugadores · top: [['Nikola Jokic', 1], ['Victor Wembanyama', 2], ['Luka Doncic', 3]]",
+  "  leídos 539: [['Nikola Jokic', 1], ['Victor Wembanyama', 2], ['Luka Doncic', 3], ['Shai Gilgeous-Alexander', 4], ['Cade Cunningham', 5], ['Tyrese Maxey', 6]]",
+  "  ok: 539 jugadores · top: [['Nikola Jokic', 1], ['Victor Wembanyama', 2], ['Luka Doncic', 3]]",
   "[fpa] FantasyPros · ADP (ESPN/Yahoo/CBS)",
   "  leídos 227: [['Nikola Jokic', 1], ['Victor Wembanyama', 2], ['Luka Doncic', 3], ['Shai Gilgeous-Alexander', 4], ['Giannis Antetokounmpo', 5], ['Cade Cunningham', 6]]",
   "  ok: 227 jugadores · top: [['Nikola Jokic', 1], ['Victor Wembanyama', 2], ['Luka Doncic', 3]]",
@@ -21,10 +21,10 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 417 (nuevos 12)",
-  "  ok: temporada regular 500 · ej: ('Duncan Robinson', {'team': 'DET', 'gp': 15, 'gs': 15, 'min': 29.3, 'pts': 13.4, 'reb': 2.1, 'ast': 2.5, 'stl': 0.6, 'blk': 0.1, 'tpm': 2.7, 'to': 1.1, 'fgp': 0.413, 'ftp': 0.842})",
+  "  juegos guardados 410 (nuevos 0)",
+  "  ok: temporada regular 497 · ej: ('Duncan Robinson', {'team': 'DET', 'gp': 15, 'gs': 15, 'min': 29.3, 'pts': 13.4, 'reb': 2.1, 'ast': 2.5, 'stl': 0.6, 'blk': 0.1, 'tpm': 2.7, 'to': 1.1, 'fgp': 0.413, 'ftp': 0.842})",
   "[depth] ESPN",
-  "  ok: 528 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1}), ('Dyson Daniels', {'team': 'ATL', 'pos': 'SF', 'rank': 1})]"
+  "  ok: 527 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1}), ('Dyson Daniels', {'team': 'ATL', 'pos': 'SF', 'rank': 1})]"
  ],
  "forms": {
   "https://hashtagbasketball.com/fantasy-basketball-rankings": {
