@@ -21,8 +21,8 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 406 (nuevos 2)",
-  "  ok: temporada regular 496 · ej: ('Julian Champagnie', {'team': 'SA', 'gp': 15, 'gs': 12, 'min': 31.1, 'pts': 9.5, 'reb': 5.7, 'ast': 1.9, 'stl': 0.9, 'blk': 0.5, 'tpm': 2.1, 'to': 0.9, 'fgp': 0.377, 'ftp': 0.826})",
+  "  juegos guardados 406 (nuevos 4)",
+  "  ok: temporada regular 496 · ej: ('Toumani Camara', {'team': 'POR', 'gp': 15, 'gs': 15, 'min': 34.7, 'pts': 15.5, 'reb': 5.3, 'ast': 1.7, 'stl': 1.1, 'blk': 0.5, 'tpm': 3.5, 'to': 1.5, 'fgp': 0.435, 'ftp': 0.684})",
   "[depth] ESPN",
   "  ok: 527 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1}), ('Dyson Daniels', {'team': 'ATL', 'pos': 'SF', 'rank': 1})]"
  ],
@@ -458,7 +458,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.6354931000"
+     "2.6308284000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -468,7 +468,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.6261031000"
+     "0.6257716000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -478,7 +478,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.4297676625"
+     "0.4298950307"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -488,7 +488,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.8192684704"
+     "2.8200018966"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -498,7 +498,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.4088746915"
+     "3.4130256987"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -508,7 +508,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.0538918711"
+     "0.0538958663"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -518,7 +518,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.0622977029"
+     "1.0622280024"
     ]
    ],
    "postbacks": [
@@ -956,7 +956,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.0594956000"
+     "2.1369939000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -966,7 +966,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.6972426000"
+     "0.7828159000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -976,7 +976,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.3849119734"
+     "0.3866023725"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -986,7 +986,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.8773027977"
+     "2.9376089288"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -996,7 +996,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.3330375398"
+     "3.3469729298"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -1006,7 +1006,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.0055031066"
+     "0.0055210570"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -1016,7 +1016,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.0753061822"
+     "1.1148243856"
     ]
    ],
    "postbacks": [
@@ -1129,7 +1129,7 @@
      "STL": "1.4",
      "BLK": "3.6",
      "TO": "2.3",
-     "TOTAL": "18.58"
+     "TOTAL": "18.55"
     },
     {
      "R#": "2",
@@ -1165,7 +1165,7 @@
      "STL": "2.1",
      "BLK": "1.0",
      "TO": "3.6",
-     "TOTAL": "13.19"
+     "TOTAL": "13.18"
     }
    ]
   },
@@ -1208,7 +1208,7 @@
      "STL": "1.4",
      "BLK": "3.5",
      "TO": "2.1",
-     "TOTAL": "17.34"
+     "TOTAL": "17.73"
     },
     {
      "R#": "2",
@@ -1227,7 +1227,7 @@
      "STL": "1.5",
      "BLK": "0.5",
      "TO": "4.0",
-     "TOTAL": "12.95"
+     "TOTAL": "13.09"
     },
     {
      "R#": "3",
@@ -1246,7 +1246,7 @@
      "STL": "1.7",
      "BLK": "0.7",
      "TO": "3.6",
-     "TOTAL": "12.31"
+     "TOTAL": "12.50"
     }
    ]
   },
