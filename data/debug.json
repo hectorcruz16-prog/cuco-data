@@ -2,8 +2,8 @@
  "log": [
   "[hh] Hashtag Basketball (ranking 9-cat temporada pasada)",
   "  selector ctl00$ContentPlaceHolder1$DDSHOW: ['30', '50', '100', '200', '300', '400', '900'] -> 900",
-  "  leídos 505: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Cooper Flagg', 3], ['Nikola Jokic', 4], ['Stephen Curry', 5], ['Jamal Murray', 6]]",
-  "  ok: 505 jugadores · top: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Cooper Flagg', 3]]",
+  "  leídos 505: [['Victor Wembanyama', 1], ['Cooper Flagg', 2], ['Luka Doncic', 3], ['Nikola Jokic', 4], ['Stephen Curry', 5], ['Jamal Murray', 6]]",
+  "  ok: 505 jugadores · top: [['Victor Wembanyama', 1], ['Cooper Flagg', 2], ['Luka Doncic', 3]]",
   "[hhp] Hashtag · proyecciones 2026-27 (top 30 gratis)",
   "  no encontré selector de cantidad; uso la página tal cual",
   "  leídos 30: [['Victor Wembanyama', 1], ['Luka Doncic', 2], ['Nikola Jokic', 3], ['Cooper Flagg', 4], ['Karl-Anthony Towns', 5], ['Jamal Murray', 6]]",
@@ -17,11 +17,11 @@
   "[bbref] 2026",
   "  ok: 583 jugadores",
   "[bbref] 2027",
-  "  ok: 506 jugadores",
+  "  FALLÓ: no encontré la tabla per_game_stats",
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 406 (nuevos 4)",
+  "  juegos guardados 410 (nuevos 4)",
   "  ok: temporada regular 496 · ej: ('Toumani Camara', {'team': 'POR', 'gp': 15, 'gs': 15, 'min': 34.7, 'pts': 15.5, 'reb': 5.3, 'ast': 1.7, 'stl': 1.1, 'blk': 0.5, 'tpm': 3.5, 'to': 1.5, 'fgp': 0.435, 'ftp': 0.684})",
   "[depth] ESPN",
   "  ok: 527 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1}), ('Dyson Daniels', {'team': 'ATL', 'pos': 'SF', 'rank': 1})]"
@@ -458,7 +458,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.6308284000"
+     "2.6392907000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -468,7 +468,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.6257716000"
+     "0.6192896000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -478,7 +478,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.4298950307"
+     "0.4306524099"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -488,7 +488,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.8200018966"
+     "2.8183734829"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -498,7 +498,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.4130256987"
+     "3.4124116352"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -508,7 +508,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.0538958663"
+     "0.0538524216"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -518,7 +518,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.0622280024"
+     "1.0665345584"
     ]
    ],
    "postbacks": [
@@ -956,7 +956,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.1369939000"
+     "2.1399803000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -966,7 +966,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.7828159000"
+     "0.7990075000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -976,7 +976,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.3866023725"
+     "0.3310780263"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -986,7 +986,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.9376089288"
+     "2.9550221989"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -996,7 +996,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.3469729298"
+     "3.3564770352"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -1006,7 +1006,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.0055210570"
+     "0.0000000000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -1016,7 +1016,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.1148243856"
+     "1.1189651985"
     ]
    ],
    "postbacks": [
@@ -1129,10 +1129,28 @@
      "STL": "1.4",
      "BLK": "3.6",
      "TO": "2.3",
-     "TOTAL": "18.55"
+     "TOTAL": "18.56"
     },
     {
      "R#": "2",
+     "PLAYER": "Cooper Flagg C.Flagg",
+     "POS": "SG,SF,PF",
+     "TEAM": "DAL",
+     "GP": "29",
+     "MPG": "35.3",
+     "FG%": "0.493 (9.1/18.5)",
+     "FT%": "0.877 (7.9/9.0)",
+     "3PM": "1.5",
+     "PTS": "27.6",
+     "TREB": "6.9",
+     "AST": "8.2",
+     "STL": "2.1",
+     "BLK": "1.0",
+     "TO": "3.7",
+     "TOTAL": "13.66"
+    },
+    {
+     "R#": "3",
      "PLAYER": "Luka Doncic L.Doncic",
      "POS": "PG,SG",
      "TEAM": "LAL",
@@ -1147,25 +1165,7 @@
      "STL": "1.7",
      "BLK": "0.5",
      "TO": "4.9",
-     "TOTAL": "13.60"
-    },
-    {
-     "R#": "3",
-     "PLAYER": "Cooper Flagg C.Flagg",
-     "POS": "SG,SF,PF",
-     "TEAM": "DAL",
-     "GP": "28",
-     "MPG": "35.2",
-     "FG%": "0.489 (9.0/18.3)",
-     "FT%": "0.873 (7.6/8.8)",
-     "3PM": "1.6",
-     "PTS": "27.1",
-     "TREB": "6.9",
-     "AST": "7.9",
-     "STL": "2.1",
-     "BLK": "1.0",
-     "TO": "3.6",
-     "TOTAL": "13.18"
+     "TOTAL": "13.58"
     }
    ]
   },
@@ -1208,7 +1208,7 @@
      "STL": "1.4",
      "BLK": "3.5",
      "TO": "2.1",
-     "TOTAL": "17.73"
+     "TOTAL": "17.70"
     },
     {
      "R#": "2",
@@ -1227,7 +1227,7 @@
      "STL": "1.5",
      "BLK": "0.5",
      "TO": "4.0",
-     "TOTAL": "13.09"
+     "TOTAL": "13.06"
     },
     {
      "R#": "3",
@@ -1246,7 +1246,7 @@
      "STL": "1.7",
      "BLK": "0.7",
      "TO": "3.6",
-     "TOTAL": "12.50"
+     "TOTAL": "12.46"
     }
    ]
   },
@@ -1269,7 +1269,7 @@
     },
     {
      "RANK": "2",
-     "PLAYER": "Victor Wembanyama (SAS - C)",
+     "PLAYER": "Victor Wembanyama (SAS - C) DTD",
      "YAHOO": "2",
      "ESPN": "2",
      "AVG": "2.0"
