@@ -21,8 +21,8 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 410 (nuevos 4)",
-  "  ok: temporada regular 496 · ej: ('Toumani Camara', {'team': 'POR', 'gp': 15, 'gs': 15, 'min': 34.7, 'pts': 15.5, 'reb': 5.3, 'ast': 1.7, 'stl': 1.1, 'blk': 0.5, 'tpm': 3.5, 'to': 1.5, 'fgp': 0.435, 'ftp': 0.684})",
+  "  juegos guardados 404 (nuevos 6)",
+  "  ok: temporada regular 496 · ej: ('Aday Mara', {'team': 'OKC', 'gp': 15, 'gs': 6, 'min': 27.0, 'pts': 14.5, 'reb': 8.9, 'ast': 2.8, 'stl': 0.7, 'blk': 1.8, 'tpm': 0.1, 'to': 1.8, 'fgp': 0.636, 'ftp': 0.49})",
   "[depth] ESPN",
   "  ok: 527 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1}), ('Dyson Daniels', {'team': 'ATL', 'pos': 'SF', 'rank': 1})]"
  ],
@@ -527,8 +527,6 @@
    ],
    "text": [
     "rest of season rankings are on our projections page",
-    "MORE INFORMATION",
-    "MORE DETAILS",
     "Show"
    ]
   },
@@ -956,7 +954,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.1399803000"
+     "2.1432176000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -966,7 +964,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.7990075000"
+     "0.7981581000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -976,7 +974,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.3310780263"
+     "0.3307063074"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -986,7 +984,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.9550221989"
+     "2.9526251794"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -1227,7 +1225,7 @@
      "STL": "1.5",
      "BLK": "0.5",
      "TO": "4.0",
-     "TOTAL": "13.06"
+     "TOTAL": "13.05"
     },
     {
      "R#": "3",
@@ -1269,7 +1267,7 @@
     },
     {
      "RANK": "2",
-     "PLAYER": "Victor Wembanyama (SAS - C) DTD",
+     "PLAYER": "Victor Wembanyama (SAS - C) OUT",
      "YAHOO": "2",
      "ESPN": "2",
      "AVG": "2.0"
