@@ -21,10 +21,10 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 410 (nuevos 6)",
-  "  ok: temporada regular 497 · ej: ('Aday Mara', {'team': 'OKC', 'gp': 15, 'gs': 6, 'min': 27.0, 'pts': 14.5, 'reb': 8.9, 'ast': 2.8, 'stl': 0.7, 'blk': 1.8, 'tpm': 0.1, 'to': 1.8, 'fgp': 0.636, 'ftp': 0.49})",
+  "  juegos guardados 409 (nuevos 2)",
+  "  ok: temporada regular 497 · ej: ('Michael Porter Jr.', {'team': 'NO', 'gp': 15, 'gs': 15, 'min': 33.1, 'pts': 18.9, 'reb': 6.8, 'ast': 2.1, 'stl': 0.7, 'blk': 0.3, 'tpm': 3.1, 'to': 1.7, 'fgp': 0.455, 'ftp': 0.864})",
   "[depth] ESPN",
-  "  ok: 526 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('Nickeil Alexander-Walker', {'team': 'ATL', 'pos': 'SG', 'rank': 1}), ('Dyson Daniels', {'team': 'ATL', 'pos': 'SF', 'rank': 1})]"
+  "  ok: 526 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('CJ McCollum', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('RayJ Dennis', {'team': 'ATL', 'pos': 'PG', 'rank': 3})]"
  ],
  "forms": {
   "https://hashtagbasketball.com/fantasy-basketball-rankings": {
@@ -458,7 +458,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.6405116000"
+     "2.6419722000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -468,7 +468,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.6134149000"
+     "0.6111776000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -478,7 +478,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.4321663738"
+     "0.4320418331"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -488,7 +488,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.8212388797"
+     "2.8206660848"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -498,7 +498,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.3815734088"
+     "3.3822180967"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -508,7 +508,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.0539002598"
+     "0.0538572545"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -518,7 +518,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.0669296799"
+     "1.0658674576"
     ]
    ],
    "postbacks": [
@@ -527,8 +527,6 @@
    ],
    "text": [
     "rest of season rankings are on our projections page",
-    "MORE INFORMATION",
-    "MORE DETAILS",
     "Show"
    ]
   },
@@ -1129,7 +1127,7 @@
      "STL": "1.4",
      "BLK": "3.6",
      "TO": "2.3",
-     "TOTAL": "18.49"
+     "TOTAL": "18.53"
     },
     {
      "R#": "2",
@@ -1147,7 +1145,7 @@
      "STL": "2.1",
      "BLK": "1.0",
      "TO": "3.7",
-     "TOTAL": "13.58"
+     "TOTAL": "13.57"
     },
     {
      "R#": "3",
@@ -1165,7 +1163,7 @@
      "STL": "1.7",
      "BLK": "0.5",
      "TO": "4.9",
-     "TOTAL": "13.53"
+     "TOTAL": "13.52"
     }
    ]
   },
