@@ -2,7 +2,7 @@
  "log": [
   "[hh] Hashtag Basketball (ranking 9-cat temporada pasada)",
   "  selector ctl00$ContentPlaceHolder1$DDSHOW: ['30', '50', '100', '200', '300', '400', '900'] -> 900",
-  "  leídos 506: [['Victor Wembanyama', 1], ['Cooper Flagg', 2], ['Luka Doncic', 3], ['Nikola Jokic', 4], ['Stephen Curry', 5], ['Jamal Murray', 6]]",
+  "  leídos 506: [['Victor Wembanyama', 1], ['Cooper Flagg', 2], ['Luka Doncic', 3], ['Stephen Curry', 4], ['Nikola Jokic', 5], ['Jamal Murray', 6]]",
   "  ok: 506 jugadores · top: [['Victor Wembanyama', 1], ['Cooper Flagg', 2], ['Luka Doncic', 3]]",
   "[hhp] Hashtag · proyecciones 2026-27 (top 30 gratis)",
   "  no encontré selector de cantidad; uso la página tal cual",
@@ -21,7 +21,7 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 409 (nuevos 2)",
+  "  juegos guardados 411 (nuevos 2)",
   "  ok: temporada regular 497 · ej: ('Michael Porter Jr.', {'team': 'NO', 'gp': 15, 'gs': 15, 'min': 33.1, 'pts': 18.9, 'reb': 6.8, 'ast': 2.1, 'stl': 0.7, 'blk': 0.3, 'tpm': 3.1, 'to': 1.7, 'fgp': 0.455, 'ftp': 0.864})",
   "[depth] ESPN",
   "  ok: 526 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('CJ McCollum', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('RayJ Dennis', {'team': 'ATL', 'pos': 'PG', 'rank': 3})]"
@@ -458,7 +458,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.6419722000"
+     "2.6391693000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -468,7 +468,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.6111776000"
+     "0.6140905000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -478,7 +478,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.4320418331"
+     "0.4349314898"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -488,7 +488,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.8206660848"
+     "2.8216744971"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -498,7 +498,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.3822180967"
+     "3.4295071953"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -508,7 +508,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.0538572545"
+     "0.0539298784"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -518,7 +518,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.0658674576"
+     "1.0544477684"
     ]
    ],
    "postbacks": [
@@ -954,7 +954,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.1308261000"
+     "2.1291143000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -964,7 +964,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.7977900000"
+     "0.7971356000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -974,7 +974,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.3307536031"
+     "0.3308684906"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -984,7 +984,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.9538069217"
+     "2.9563217565"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -994,7 +994,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.3524964058"
+     "3.3533986853"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -1014,7 +1014,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.1185407912"
+     "1.1200727414"
     ]
    ],
    "postbacks": [
@@ -1127,7 +1127,7 @@
      "STL": "1.4",
      "BLK": "3.6",
      "TO": "2.3",
-     "TOTAL": "18.53"
+     "TOTAL": "18.58"
     },
     {
      "R#": "2",
@@ -1145,7 +1145,7 @@
      "STL": "2.1",
      "BLK": "1.0",
      "TO": "3.7",
-     "TOTAL": "13.57"
+     "TOTAL": "13.61"
     },
     {
      "R#": "3",
@@ -1163,7 +1163,7 @@
      "STL": "1.7",
      "BLK": "0.5",
      "TO": "4.9",
-     "TOTAL": "13.52"
+     "TOTAL": "13.59"
     }
    ]
   },
