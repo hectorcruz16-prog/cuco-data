@@ -21,7 +21,7 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 404 (nuevos 3)",
+  "  juegos guardados 410 (nuevos 6)",
   "  ok: temporada regular 495 · ej: ('Isaac Okoro', {'team': 'CHI', 'gp': 15, 'gs': 15, 'min': 25.9, 'pts': 7.7, 'reb': 2.7, 'ast': 1.7, 'stl': 0.9, 'blk': 0.4, 'tpm': 1.0, 'to': 0.8, 'fgp': 0.5, 'ftp': 0.542})",
   "[depth] ESPN",
   "  ok: 526 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('CJ McCollum', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('RayJ Dennis', {'team': 'ATL', 'pos': 'PG', 'rank': 3})]"
@@ -458,7 +458,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.6391693000"
+     "2.6107365000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -468,7 +468,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.6140905000"
+     "0.5658971000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -478,7 +478,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.4349314898"
+     "0.4681194681"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -488,7 +488,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.8216744971"
+     "2.7983398369"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -498,7 +498,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.4295071953"
+     "3.3492802401"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -508,7 +508,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.0539298784"
+     "0.0538334179"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -518,7 +518,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.0544477684"
+     "1.0559790281"
     ]
    ],
    "postbacks": [
@@ -527,6 +527,8 @@
    ],
    "text": [
     "rest of season rankings are on our projections page",
+    "MORE INFORMATION",
+    "MORE DETAILS",
     "Show"
    ]
   },
@@ -954,7 +956,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.1310920000"
+     "2.1292621000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -984,7 +986,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.9534621860"
+     "2.9535473755"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -1116,54 +1118,54 @@
      "PLAYER": "Victor Wembanyama V.Wembanyama",
      "POS": "C",
      "TEAM": "SA",
-     "GP": "30",
-     "MPG": "31.8",
-     "FG%": "0.522 (11.4/21.8)",
-     "FT%": "0.799 (7.0/8.8)",
+     "GP": "31",
+     "MPG": "31.7",
+     "FG%": "0.522 (11.3/21.6)",
+     "FT%": "0.798 (7.0/8.8)",
      "3PM": "2.1",
-     "PTS": "31.9",
-     "TREB": "12.7",
+     "PTS": "31.7",
+     "TREB": "12.5",
      "AST": "2.9",
      "STL": "1.4",
-     "BLK": "3.6",
-     "TO": "2.3",
-     "TOTAL": "18.58"
+     "BLK": "3.7",
+     "TO": "2.4",
+     "TOTAL": "18.61"
     },
     {
      "R#": "2",
      "PLAYER": "Cooper Flagg C.Flagg",
      "POS": "SG,SF,PF",
      "TEAM": "DAL",
-     "GP": "29",
-     "MPG": "35.3",
-     "FG%": "0.493 (9.1/18.5)",
-     "FT%": "0.877 (7.9/9.0)",
-     "3PM": "1.5",
-     "PTS": "27.6",
-     "TREB": "6.9",
+     "GP": "30",
+     "MPG": "35.4",
+     "FG%": "0.490 (9.2/18.8)",
+     "FT%": "0.881 (7.9/9.0)",
+     "3PM": "1.6",
+     "PTS": "28.0",
+     "TREB": "7.0",
      "AST": "8.2",
      "STL": "2.1",
-     "BLK": "1.0",
-     "TO": "3.7",
-     "TOTAL": "13.61"
+     "BLK": "1.1",
+     "TO": "3.5",
+     "TOTAL": "14.18"
     },
     {
      "R#": "3",
      "PLAYER": "Luka Doncic L.Doncic",
      "POS": "PG,SG",
      "TEAM": "LAL",
-     "GP": "25",
+     "GP": "26",
      "MPG": "35.9",
-     "FG%": "0.457 (11.6/25.3)",
-     "FT%": "0.853 (8.1/9.5)",
+     "FG%": "0.459 (11.6/25.3)",
+     "FT%": "0.851 (8.1/9.5)",
      "3PM": "4.8",
-     "PTS": "36.0",
-     "TREB": "6.4",
-     "AST": "7.8",
+     "PTS": "36.2",
+     "TREB": "6.3",
+     "AST": "7.9",
      "STL": "1.7",
      "BLK": "0.5",
-     "TO": "4.9",
-     "TOTAL": "13.59"
+     "TO": "4.7",
+     "TOTAL": "13.75"
     }
    ]
   },
