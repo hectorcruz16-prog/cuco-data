@@ -21,8 +21,8 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 411 (nuevos 2)",
-  "  ok: temporada regular 497 · ej: ('Michael Porter Jr.', {'team': 'NO', 'gp': 15, 'gs': 15, 'min': 33.1, 'pts': 18.9, 'reb': 6.8, 'ast': 2.1, 'stl': 0.7, 'blk': 0.3, 'tpm': 3.1, 'to': 1.7, 'fgp': 0.455, 'ftp': 0.864})",
+  "  juegos guardados 404 (nuevos 3)",
+  "  ok: temporada regular 495 · ej: ('Isaac Okoro', {'team': 'CHI', 'gp': 15, 'gs': 15, 'min': 25.9, 'pts': 7.7, 'reb': 2.7, 'ast': 1.7, 'stl': 0.9, 'blk': 0.4, 'tpm': 1.0, 'to': 0.8, 'fgp': 0.5, 'ftp': 0.542})",
   "[depth] ESPN",
   "  ok: 526 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('CJ McCollum', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('RayJ Dennis', {'team': 'ATL', 'pos': 'PG', 'rank': 3})]"
  ],
@@ -954,7 +954,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.1291143000"
+     "2.1310920000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -964,7 +964,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.7971356000"
+     "0.7997026000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
@@ -974,7 +974,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.3308684906"
+     "0.3311548262"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -984,7 +984,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.9563217565"
+     "2.9534621860"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -994,7 +994,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.3533986853"
+     "3.3592655901"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -1014,7 +1014,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.1200727414"
+     "1.1226417845"
     ]
    ],
    "postbacks": [
@@ -1206,7 +1206,7 @@
      "STL": "1.4",
      "BLK": "3.5",
      "TO": "2.1",
-     "TOTAL": "17.67"
+     "TOTAL": "17.70"
     },
     {
      "R#": "2",
@@ -1225,7 +1225,7 @@
      "STL": "1.5",
      "BLK": "0.5",
      "TO": "4.0",
-     "TOTAL": "13.04"
+     "TOTAL": "13.08"
     },
     {
      "R#": "3",
@@ -1244,7 +1244,7 @@
      "STL": "1.7",
      "BLK": "0.7",
      "TO": "3.6",
-     "TOTAL": "12.44"
+     "TOTAL": "12.48"
     }
    ]
   },
@@ -1267,7 +1267,7 @@
     },
     {
      "RANK": "2",
-     "PLAYER": "Victor Wembanyama (SAS - C) DTD",
+     "PLAYER": "Victor Wembanyama (SAS - C)",
      "YAHOO": "2",
      "ESPN": "2",
      "AVG": "2.0"
