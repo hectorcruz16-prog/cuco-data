@@ -21,10 +21,10 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 409 (nuevos 5)",
-  "  ok: temporada regular 495 · ej: ('Zion Williamson', {'team': 'NO', 'gp': 15, 'gs': 15, 'min': 35.1, 'pts': 22.7, 'reb': 5.4, 'ast': 2.9, 'stl': 1.2, 'blk': 1.1, 'tpm': 0.6, 'to': 3.0, 'fgp': 0.546, 'ftp': 0.711})",
+  "  juegos guardados 411 (nuevos 6)",
+  "  ok: temporada regular 496 · ej: ('Julian Champagnie', {'team': 'SA', 'gp': 15, 'gs': 12, 'min': 30.5, 'pts': 8.5, 'reb': 5.5, 'ast': 1.8, 'stl': 0.7, 'blk': 0.5, 'tpm': 2.1, 'to': 0.6, 'fgp': 0.345, 'ftp': 0.824})",
   "[depth] ESPN",
-  "  ok: 526 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('CJ McCollum', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('RayJ Dennis', {'team': 'ATL', 'pos': 'PG', 'rank': 3})]"
+  "  ok: 524 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('CJ McCollum', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('RayJ Dennis', {'team': 'ATL', 'pos': 'PG', 'rank': 3})]"
  ],
  "forms": {
   "https://hashtagbasketball.com/fantasy-basketball-rankings": {
@@ -458,7 +458,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFGP",
      "hidden",
-     "2.6257429000"
+     "2.6602593000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFftpzz",
@@ -468,17 +468,17 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFFTP",
      "hidden",
-     "0.5643242000"
+     "0.5580661000"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFtgmzz",
      "hidden",
-     ""
+     "good"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFTGM",
      "hidden",
-     "0.4681922840"
+     "0.5008635018"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFptszz",
@@ -488,7 +488,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFPTS",
      "hidden",
-     "2.7970614117"
+     "2.7972759017"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFrebzz",
@@ -498,7 +498,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFREB",
      "hidden",
-     "3.3467181596"
+     "3.3908233805"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFastzz",
@@ -508,7 +508,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFAST",
      "hidden",
-     "0.0538808624"
+     "0.0538414938"
     ],
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFstlzz",
@@ -518,7 +518,7 @@
     [
      "ctl00$ContentPlaceHolder1$GridView1$ctl02$HFSTL",
      "hidden",
-     "1.0614111471"
+     "0.8487407395"
     ]
    ],
    "postbacks": [
@@ -1116,18 +1116,18 @@
      "PLAYER": "Victor Wembanyama V.Wembanyama",
      "POS": "C",
      "TEAM": "SA",
-     "GP": "31",
-     "MPG": "31.7",
-     "FG%": "0.522 (11.3/21.6)",
-     "FT%": "0.798 (7.0/8.8)",
-     "3PM": "2.1",
+     "GP": "32",
+     "MPG": "31.6",
+     "FG%": "0.522 (11.3/21.7)",
+     "FT%": "0.798 (6.9/8.7)",
+     "3PM": "2.2",
      "PTS": "31.7",
-     "TREB": "12.5",
+     "TREB": "12.6",
      "AST": "2.9",
-     "STL": "1.4",
-     "BLK": "3.7",
+     "STL": "1.3",
+     "BLK": "3.8",
      "TO": "2.4",
-     "TOTAL": "18.63"
+     "TOTAL": "18.74"
     },
     {
      "R#": "2",
@@ -1145,7 +1145,7 @@
      "STL": "2.1",
      "BLK": "1.1",
      "TO": "3.5",
-     "TOTAL": "14.19"
+     "TOTAL": "14.18"
     },
     {
      "R#": "3",
