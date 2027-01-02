@@ -21,8 +21,8 @@
   "[adv] 2026",
   "  ok: 583 · ej: ('Amen Thompson', {'usg': 20.0, 'per': 18.9, 'ts': 0.594, 'bpm': 2.6, 'ws48': 0.167, 'mp': 2953.0})",
   "[l15] ESPN box scores",
-  "  juegos guardados 414 (nuevos 3)",
-  "  ok: temporada regular 496 · ej: ('Julian Champagnie', {'team': 'SA', 'gp': 15, 'gs': 12, 'min': 30.5, 'pts': 8.5, 'reb': 5.5, 'ast': 1.8, 'stl': 0.7, 'blk': 0.5, 'tpm': 2.1, 'to': 0.6, 'fgp': 0.345, 'ftp': 0.824})",
+  "  juegos guardados 400 (nuevos 1)",
+  "  ok: temporada regular 496 · ej: ('Carter Bryant', {'team': 'SA', 'gp': 15, 'gs': 3, 'min': 22.9, 'pts': 7.8, 'reb': 3.4, 'ast': 1.3, 'stl': 1.3, 'blk': 0.3, 'tpm': 1.4, 'to': 0.7, 'fgp': 0.512, 'ftp': 0.714})",
   "[depth] ESPN",
   "  ok: 524 · titulares: 150 · ej: [('Kingston Flemings', {'team': 'ATL', 'pos': 'PG', 'rank': 1}), ('CJ McCollum', {'team': 'ATL', 'pos': 'PG', 'rank': 2}), ('RayJ Dennis', {'team': 'ATL', 'pos': 'PG', 'rank': 3})]"
  ],
